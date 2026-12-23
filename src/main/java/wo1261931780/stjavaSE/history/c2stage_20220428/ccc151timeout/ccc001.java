@@ -17,7 +17,7 @@ public class ccc001 {
                     Thread.sleep(2000);
                     // 线程休眠若干时间后继续执行
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
                 }
             }
             // 我们默认调用start启动线程，线程自己调用run方法，

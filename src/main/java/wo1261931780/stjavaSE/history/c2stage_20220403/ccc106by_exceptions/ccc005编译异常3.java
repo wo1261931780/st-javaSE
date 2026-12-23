@@ -33,7 +33,7 @@ public class ccc005编译异常3 {
             parseTime("2011-11-11 11:11:11");
             System.out.println("功能操作成功~~~");
         } catch (Exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc005编译异常3.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             System.out.println("功能操作失败~~~");
         }
         System.out.println("程序结束。。。。");

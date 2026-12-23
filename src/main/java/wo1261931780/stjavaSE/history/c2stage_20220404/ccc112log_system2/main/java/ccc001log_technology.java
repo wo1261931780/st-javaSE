@@ -31,7 +31,7 @@ public class ccc001log_technology {
             demorun.trace("trace：" + b);
             System.out.println(a / b);
         } catch (Exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc001log_technology.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             demorun.error("出现异常error：" + e);
             // 这里抛出的是异常对象，
             // 我上面异常对象是e，那么error中出现的就是e

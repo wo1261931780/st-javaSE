@@ -34,7 +34,7 @@ public class ccc003operator_thread extends Thread {
             }
         } catch (Exception e) {
             // throw new RuntimeException(e);
-            // e.printStackTrace();
+            // java.util.logging.Logger.getLogger(ccc003operator_thread.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             System.out.println(demosoc.getRemoteSocketAddress() + "已经下线");
         }
     }

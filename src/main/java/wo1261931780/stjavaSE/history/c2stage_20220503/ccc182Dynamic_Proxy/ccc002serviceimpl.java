@@ -21,7 +21,7 @@ public class ccc002serviceimpl implements ccc001service {
             }
         } catch (Exception e) {
             // throw new RuntimeException(e);
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc002serviceimpl.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         } finally {
             // long endtime = System.currentTimeMillis();
             // System.out.println("登录耗时：" + (endtime - starttime) / 1000 + "s");
@@ -38,7 +38,7 @@ public class ccc002serviceimpl implements ccc001service {
             System.out.println("搜索了2000个用户");
         } catch (Exception e) {
             // throw new RuntimeException(e);
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc002serviceimpl.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         // long endtime = System.currentTimeMillis();
         // System.out.println("登录耗时：" + (endtime - starttime) / 1000 + "s");
@@ -53,7 +53,7 @@ public class ccc002serviceimpl implements ccc001service {
             return true;
         } catch (Exception e) {
             // throw new RuntimeException(e);
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc002serviceimpl.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         // long endtime = System.currentTimeMillis();
         // System.out.println("登录耗时：" + (endtime - starttime) / 1000 + "s");

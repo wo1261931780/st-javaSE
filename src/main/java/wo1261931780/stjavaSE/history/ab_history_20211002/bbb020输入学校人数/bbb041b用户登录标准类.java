@@ -8,7 +8,7 @@ public class bbb041b用户登录标准类 {
 	String name1;
 	String pw;
 	private String name = "name";
-	private String password = System.getenv("DEMO_LOGIN_PASSWORD");
+	private final String password = System.getenv("DEMO_LOGIN_PASSWORD");
 
 	public bbb041b用户登录标准类() {
 		System.out.println("欢迎");

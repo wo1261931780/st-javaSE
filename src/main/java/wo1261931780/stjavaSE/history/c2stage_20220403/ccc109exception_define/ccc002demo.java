@@ -12,7 +12,7 @@ public class ccc002demo {
         try {
             show(-55);
         } catch (ccc001exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc002demo.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         //trycatch环绕和添加到方法签名，好像二者选择一个就可以
     }

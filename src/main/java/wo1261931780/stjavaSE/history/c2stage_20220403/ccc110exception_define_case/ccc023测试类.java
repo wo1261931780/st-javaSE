@@ -12,7 +12,7 @@ public class ccc023测试类 {
         try {
             x.checkscore(x2);
         } catch (ccc021分数异常 e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc023测试类.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
     }
 }

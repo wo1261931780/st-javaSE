@@ -16,7 +16,7 @@ public class ccc001client {
     public static void main(String[] args) throws IOException {
         DatagramSocket demo_s = new DatagramSocket(8888);
         byte[] demo_st = "123456".getBytes();
-        DatagramPacket demo_p = new DatagramPacket(demo_st, demo_st.length, InetAddress.getByName("224.0.1.1"), 8080);
+        DatagramPacket demo_p = new DatagramPacket(demo_st, demo_st.length, InetAddress.getByName(System.getenv("MCAST_GROUP_ADDRESS")), 8080);
         demo_s.send(demo_p);
     }
 }

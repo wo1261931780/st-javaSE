@@ -39,7 +39,7 @@ public class ccc002 {
                 // getName.invoke(obj,"123");
             } catch (Exception e) {
                 // throw new RuntimeException(e);
-                e.printStackTrace();
+                java.util.logging.Logger.getLogger(ccc002.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             }
         }
     }

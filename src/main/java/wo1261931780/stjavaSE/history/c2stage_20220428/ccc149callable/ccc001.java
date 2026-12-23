@@ -26,7 +26,7 @@ public class ccc001 {
             System.out.println("我是执行结果：" + res);
         } catch (Exception e) {
             // throw new RuntimeException(e);
-            e.printStackTrace();// 打印异常结果
+            java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);// 打印异常结果
         }
     }
 }

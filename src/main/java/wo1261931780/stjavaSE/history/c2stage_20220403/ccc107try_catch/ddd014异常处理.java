@@ -14,7 +14,7 @@ public class ddd014异常处理 {
             System.out.println(x[3]);
         } catch (ArrayIndexOutOfBoundsException x) {
             System.out.println("错误代码ArrayIndexOutOfBoundsException");
-            x.printStackTrace();
+            java.util.logging.Logger.getLogger(ddd014异常处理.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", x);
             // 上面这个代码，会展示jvm中的错误，可以用来作为替代
         }
         // 在不设置异常处理的情况下，

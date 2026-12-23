@@ -22,7 +22,7 @@ public class ccc002 {
                     method.invoke(o);// 这里还是需要新建对象
                 } catch (Exception e) {
                     // throw new Exception(e);
-                    e.printStackTrace();
+                    java.util.logging.Logger.getLogger(ccc002.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
                 }
 
             }

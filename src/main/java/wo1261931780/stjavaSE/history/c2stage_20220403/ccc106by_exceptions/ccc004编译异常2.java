@@ -31,7 +31,7 @@ import java.util.Date;
  * try{
  * // 可能出现异常的代码！
  * }catch (Exception e){
- * e.printStackTrace(); // 直接打印异常栈信息
+ * java.util.logging.Logger.getLogger(ccc004编译异常2.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e); // 直接打印异常栈信息
  * }
  * Exception可以捕获处理一切异常类型！
  * <p>
@@ -55,7 +55,7 @@ public class ccc004编译异常2 {
 
             InputStream is = new FileInputStream("E:/meinv.jpg");
         } catch (Exception e) {
-            e.printStackTrace(); // 打印异常栈信息
+            java.util.logging.Logger.getLogger(ccc004编译异常2.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e); // 打印异常栈信息
         }
     }
 }

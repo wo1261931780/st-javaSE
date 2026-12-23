@@ -56,7 +56,7 @@ public class ccc001 {
                 x2.write(demo, 0, len);
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         long endtime = System.currentTimeMillis();
         int during = (int) (endtime - sttime);
@@ -76,7 +76,7 @@ public class ccc001 {
                 x2.write(len);
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         long endtime = System.currentTimeMillis();
         int during = (int) (endtime - sttime);
@@ -98,7 +98,7 @@ public class ccc001 {
                 x2.write(demo, 0, len);
             }
         } catch (Exception e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         long endtime = System.currentTimeMillis();
         int during = (int) (endtime - sttime);

@@ -15,7 +15,7 @@ public class ddd019throws异常 {
         try {
             dddx(x1);
         } catch (ParseException e) {
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ddd019throws异常.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         // 自动这里也可以重新抛出异常，也可以直接try...catch跳过
 

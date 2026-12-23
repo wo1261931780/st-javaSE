@@ -29,7 +29,7 @@ public class ccc001demo_name {
                             //     // 这里的启动功能，是使用了java虚拟机的功能，
                             //     // 但是启动只能针对exe文件，其他的暂时不生效
                             // } catch (IOException e) {
-                            //     e.printStackTrace();
+                            //     java.util.logging.Logger.getLogger(ccc001demo_name.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
                             // }
                             return;
                             // 为什么这里没有终止程序

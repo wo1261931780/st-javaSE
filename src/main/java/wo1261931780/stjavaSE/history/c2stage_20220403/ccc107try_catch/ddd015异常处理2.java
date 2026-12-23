@@ -35,7 +35,7 @@ public class ddd015异常处理2 {
             // 2.语句输出：
             // java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
             // ----------------------------------------------
-            x.printStackTrace();
+            java.util.logging.Logger.getLogger(ddd015异常处理2.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", x);
             // 3.语句输出：
             // java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
             // at c2stage_20220403.ddd013异常处理.ddd014异常处理2.method(ddd014异常处理2.java:20)

@@ -17,7 +17,7 @@ public class ccc001 {
                 System.out.println("请输入价格");
                 int demo = x.nextInt();
             } catch (Exception e) {
-                e.printStackTrace();
+                java.util.logging.Logger.getLogger(ccc001.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             }
         }
     }

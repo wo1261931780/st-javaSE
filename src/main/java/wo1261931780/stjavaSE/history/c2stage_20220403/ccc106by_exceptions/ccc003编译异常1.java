@@ -56,7 +56,7 @@ public class ccc003编译异常1 {
             System.out.println(x[3]);
         } catch (ArrayIndexOutOfBoundsException e) {
             // System.out.println(e);
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc003编译异常1.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
             System.out.println("程序已经执行");
         }
     }
@@ -74,7 +74,7 @@ public class ccc003编译异常1 {
             System.out.println(x2);
         } catch (ParseException e) {
             // System.out.println("错误代码ParseException");
-            e.printStackTrace();
+            java.util.logging.Logger.getLogger(ccc003编译异常1.class.getName()).log(java.util.logging.Level.WARNING, "Exception occurred", e);
         }
         // return x2;
     }
